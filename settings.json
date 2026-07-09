@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "amdatik565.aternos",
+    "ip": "amdatik565.aternos.me",
     "port": 64523,
     "version": "1.20.1",
     "try-creative": false
